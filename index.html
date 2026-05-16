@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu and Cart UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar__brand">
+      <div class="brandMark">VM</div>
+      <div>
+        <div class="brandTitle">Vaahi Menu</div>
+        <div class="brandSub">Browse items and build cart</div>
+      </div>
+    </div>
+
+    <div class="topbar__actions">
+      <button class="btn btn--ghost" type="button">Toggle Cart</button>
+      <button class="btn" type="button">Print Bill</button>
+      <button class="btn btn--danger" type="button">
+        Clear Cart <span class="pill">2</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="catalog">
+      <div class="searchRow">
+        <label class="search">
+          <span class="search__icon">/</span>
+          <input type="text" placeholder="Search menu items..." />
+        </label>
+        <div class="searchMeta">6 items found</div>
+      </div>
+
+      <div class="sectionChips">
+        <button class="chip isActive" type="button">All</button>
+        <button class="chip" type="button">Starters</button>
+        <button class="chip" type="button">Main Course</button>
+        <button class="chip" type="button">Beverages</button>
+      </div>
+
+      <div class="itemsRoot">
+        <section>
+          <div class="sectionTitle">
+            <div class="sectionTitle__name">Popular Picks</div>
+            <div class="sectionTitle__count">3 items</div>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <div>
+                <div class="card__name">Paneer Tikka</div>
+                <div class="card__meta">
+                  <span class="tag">Veg</span>
+                  <span class="price">Rs. 180</span>
+                </div>
+              </div>
+              <div class="card__actions">
+                <button class="btn addBtn" type="button">Add</button>
+              </div>
+            </article>
+
+            <article class="card">
+              <div>
+                <div class="card__name">Chicken Burger</div>
+                <div class="card__meta">
+                  <span class="tag">Non-Veg</span>
+                  <span class="price">Rs. 220</span>
+                </div>
+              </div>
+              <div class="card__actions">
+                <button class="btn addBtn" type="button">Add</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <aside class="cart">
+      <div class="cart__header">
+        <div class="cart__title">Your Cart</div>
+        <div class="cart__subtitle">2 items selected</div>
+      </div>
+
+      <div class="cart__items">
+        <article class="line">
+          <div class="lineTop">
+            <div class="lineName">Paneer Tikka</div>
+            <div class="price">Rs. 180</div>
+          </div>
+          <div class="lineSub">Veg | Starter</div>
+          <div class="qtyRow">
+            <div class="qtyControls">
+              <button class="iconBtn" type="button">-</button>
+              <span class="qty">1</span>
+              <button class="iconBtn" type="button">+</button>
+            </div>
+            <button class="btn removeBtn" type="button">Remove</button>
+          </div>
+        </article>
+
+        <article class="line">
+          <div class="lineTop">
+            <div class="lineName">Chicken Burger</div>
+            <div class="price">Rs. 220</div>
+          </div>
+          <div class="lineSub">Non-Veg | Main</div>
+          <div class="qtyRow">
+            <div class="qtyControls">
+              <button class="iconBtn" type="button">-</button>
+              <span class="qty">1</span>
+              <button class="iconBtn" type="button">+</button>
+            </div>
+            <button class="btn removeBtn" type="button">Remove</button>
+          </div>
+        </article>
+
+        <div class="emptyState" hidden>Your cart is empty. Add some items.</div>
+      </div>
+
+      <div class="cart__footer">
+        <div class="totalsRow">
+          <span class="totalsRow__label">Total</span>
+          <span class="totalsRow__value">Rs. 400</span>
+        </div>
+        <div class="hint">Taxes may be added at checkout.</div>
+      </div>
+    </aside>
+  </main>
+
+  <div class="toast">Item added to cart</div>
+</body>
+</html>
